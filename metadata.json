@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Saffron \u0026 Stone",
+  "description": "Fresh, thoughtful food from Saffron \u0026 Stone, delivered to your door.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
